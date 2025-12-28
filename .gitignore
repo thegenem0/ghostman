@@ -1,0 +1,19 @@
+*/node_modules
+dist
+out
+.DS_Store
+.eslintcache
+*.log*
+
+# Devenv
+.devenv*
+devenv.local.nix
+
+# direnv
+.direnv
+
+# pre-commit
+.pre-commit-config.yaml
+
+bin
+frontend/wailsjs

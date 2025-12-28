@@ -1,0 +1,20 @@
+{
+    "$schema": "https://wails.io/schemas/config.v2.json",
+    "name": "Fantom",
+    "outputfilename": "Fantom",
+    "frontend:install": "pnpm install",
+    "frontend:build": "pnpm build",
+    "frontend:dev:watcher": "pnpm run dev",
+    "frontend:dev:serverUrl": "http://localhost:34115",
+    "author": {
+        "name": "thegenem0",
+        "email": ""
+    },
+    "info": {
+        "companyName": "",
+        "productName": "Fantom",
+        "productVersion": "1.0.0",
+        "copyright": "",
+        "comments": "Protocol-Agnostic Execution Engine"
+    }
+}
